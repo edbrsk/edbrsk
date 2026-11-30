@@ -2,6 +2,7 @@
 # Refer to the theme docs for more details about each of these parameters.
 # https://jpanther.github.io/congo/docs/getting-started/
 
+baseURL = "https://edbrsk.dev/"
 title = "Edgar - Software Engineer & Data Science Student"
 description = "Personal portfolio and blog of a software engineer and data science student"
 author = "Edgar"
